@@ -1,12 +1,20 @@
 {
-  "generatedAt": "2026-11-25T16:05:22.002593+00:00",
+  "generatedAt": "2026-11-30T16:05:22.057903+00:00",
   "changed": [
+    {
+      "id": "marathon-2023cf000217",
+      "headline": "Wausau man convicted of sexually assaulting child awaits sentencing",
+      "caseNo": "2023CF000217",
+      "county": "Marathon",
+      "updated": "2026-11-30T15:21:51+00:00",
+      "wccaUrl": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2023CF000217&countyNo=37&mode=details"
+    },
     {
       "id": "marathon-2026cf000604",
       "headline": "Weston man charged with attempted homicide in Wausau bar shooting",
       "caseNo": "2026CF000604",
       "county": "Marathon",
-      "updated": "2026-11-25T15:00:39+00:00",
+      "updated": "2026-11-30T15:24:51+00:00",
       "wccaUrl": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CF000604&countyNo=37&mode=details"
     }
   ]

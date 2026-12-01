@@ -4,7 +4,21 @@
     <title>WPR Court Tracker - case activity</title>
     <link>https://rowanflynnpilot.github.io/wpr-court-tracker/</link>
     <description>New activity on Marathon County court cases tracked by the Wausau Pilot &amp; Review newsroom.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 15:51:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:05:21 +0000</lastBuildDate>
+    <item>
+      <title>Court record updated: Wausau man charged with killing roommate faces January trial</title>
+      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2025cf000943</link>
+      <guid isPermaLink="false">37-2025CF000943-Some(2026-12-01T18:04:32.195Z)</guid>
+      <pubDate>Tue, 01 Dec 2026 18:04:32 +0000</pubDate>
+      <description>State of Wisconsin vs. Dustin Stinson - the official court record changed. Open the case file for the reporting.</description>
+    </item>
+    <item>
+      <title>Court record updated: Weston man charged with attempted homicide in Wausau bar shooting</title>
+      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2026cf000604</link>
+      <guid isPermaLink="false">37-2026CF000604-Some(2026-12-01T16:25:29.332Z)</guid>
+      <pubDate>Tue, 01 Dec 2026 16:25:29 +0000</pubDate>
+      <description>State of Wisconsin vs. Jacob Allen Fong Lo - the official court record changed. Open the case file for the reporting.</description>
+    </item>
     <item>
       <title>Court record updated: Birnamwood man charged with homicide in brother’s stabbing death</title>
       <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2026cf000431</link>
@@ -340,20 +354,6 @@
       <guid isPermaLink="false">wpr-wausau-2026cm000231-2026-03-17-570d24748b0f</guid>
       <pubDate>Tue, 17 Mar 2026 17:00:00 +0000</pubDate>
       <description>Criminal complaint filed; Stevens pleaded not guilty at his initial appearance and cash bond was set at $150 with sobriety and pretrial monitoring conditions.</description>
-    </item>
-    <item>
-      <title>Wausau man charged with killing roommate faces January trial</title>
-      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2025cf000943</link>
-      <guid isPermaLink="false">wpr-marathon-2025cf000943-2026-01-02-f5ab070d4259</guid>
-      <pubDate>Fri, 02 Jan 2026 17:00:00 +0000</pubDate>
-      <description>Pleaded not guilty.</description>
-    </item>
-    <item>
-      <title>Wausau man charged with killing roommate faces January trial</title>
-      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2025cf000943</link>
-      <guid isPermaLink="false">wpr-marathon-2025cf000943-2025-10-08-8bf43da002c8</guid>
-      <pubDate>Wed, 08 Oct 2025 17:00:00 +0000</pubDate>
-      <description>Charged with first-degree intentional homicide.</description>
     </item>
   </channel>
 </rss>

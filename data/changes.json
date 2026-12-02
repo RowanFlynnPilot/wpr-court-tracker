@@ -1,21 +1,13 @@
 {
-  "generatedAt": "2026-12-01T18:05:21.535691+00:00",
+  "generatedAt": "2026-12-02T18:05:22.990754+00:00",
   "changed": [
     {
       "id": "marathon-2025cf000943",
       "headline": "Wausau man charged with killing roommate faces January trial",
       "caseNo": "2025CF000943",
       "county": "Marathon",
-      "updated": "2026-12-01T18:04:32+00:00",
+      "updated": "2026-12-02T16:33:03+00:00",
       "wccaUrl": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2025CF000943&countyNo=37&mode=details"
-    },
-    {
-      "id": "marathon-2026cf000604",
-      "headline": "Weston man charged with attempted homicide in Wausau bar shooting",
-      "caseNo": "2026CF000604",
-      "county": "Marathon",
-      "updated": "2026-12-01T16:25:29+00:00",
-      "wccaUrl": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CF000604&countyNo=37&mode=details"
     }
   ]
 }

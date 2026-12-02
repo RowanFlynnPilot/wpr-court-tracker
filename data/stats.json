@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T18:05:21.535691+00:00",
+  "generatedAt": "2026-12-02T18:05:22.990754+00:00",
   "casesWatching": 8,
   "casesClosed": 0,
-  "recordChangesLogged": 36,
-  "recordChangesCaught": 28,
-  "medianDetectionMinutes": 90,
+  "recordChangesLogged": 37,
+  "recordChangesCaught": 29,
+  "medianDetectionMinutes": 92,
   "slowestDetectionMinutes": 274,
   "newsroomNotes": 17,
   "trackingSince": "2026-07-11"

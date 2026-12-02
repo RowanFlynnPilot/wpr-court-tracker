@@ -4,7 +4,14 @@
     <title>WPR Court Tracker - case activity</title>
     <link>https://rowanflynnpilot.github.io/wpr-court-tracker/</link>
     <description>New activity on Marathon County court cases tracked by the Wausau Pilot &amp; Review newsroom.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 18:05:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:05:22 +0000</lastBuildDate>
+    <item>
+      <title>Court record updated: Wausau man charged with killing roommate faces January trial</title>
+      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2025cf000943</link>
+      <guid isPermaLink="false">37-2025CF000943-Some(2026-12-02T16:33:03.887Z)</guid>
+      <pubDate>Wed, 02 Dec 2026 16:33:03 +0000</pubDate>
+      <description>State of Wisconsin vs. Dustin Stinson - the official court record changed. Open the case file for the reporting.</description>
+    </item>
     <item>
       <title>Court record updated: Wausau man charged with killing roommate faces January trial</title>
       <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2025cf000943</link>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">wpr-marathon-2025cm000682-2026-04-16-fe141eff6883</guid>
       <pubDate>Thu, 16 Apr 2026 17:00:00 +0000</pubDate>
       <description>Deferred entry of judgment approved.</description>
-    </item>
-    <item>
-      <title>Wausau man pleads not guilty to bail jumping, disorderly conduct charges</title>
-      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#wausau-2026cm000231</link>
-      <guid isPermaLink="false">wpr-wausau-2026cm000231-2026-03-17-570d24748b0f</guid>
-      <pubDate>Tue, 17 Mar 2026 17:00:00 +0000</pubDate>
-      <description>Criminal complaint filed; Stevens pleaded not guilty at his initial appearance and cash bond was set at $150 with sobriety and pretrial monitoring conditions.</description>
     </item>
   </channel>
 </rss>

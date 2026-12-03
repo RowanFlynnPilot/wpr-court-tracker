@@ -4,7 +4,14 @@
     <title>WPR Court Tracker - case activity</title>
     <link>https://rowanflynnpilot.github.io/wpr-court-tracker/</link>
     <description>New activity on Marathon County court cases tracked by the Wausau Pilot &amp; Review newsroom.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 18:05:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:05:21 +0000</lastBuildDate>
+    <item>
+      <title>Court record updated: Wausau man charged with killing roommate faces January trial</title>
+      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2025cf000943</link>
+      <guid isPermaLink="false">37-2025CF000943-Some(2026-12-03T15:49:34.442Z)</guid>
+      <pubDate>Thu, 03 Dec 2026 15:49:34 +0000</pubDate>
+      <description>State of Wisconsin vs. Dustin Stinson - the official court record changed. Open the case file for the reporting.</description>
+    </item>
     <item>
       <title>Court record updated: Wausau man charged with killing roommate faces January trial</title>
       <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2025cf000943</link>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">37-2025CM000682-Some(2026-04-28T14:08:18.483Z)</guid>
       <pubDate>Tue, 28 Apr 2026 14:08:18 +0000</pubDate>
       <description>State of Wisconsin vs. Nicholas Michael Endres - the official court record changed. Open the case file for the reporting.</description>
-    </item>
-    <item>
-      <title>Battery charge dismissed, disorderly conduct sentence deferred for Marathon County supervisor</title>
-      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2025cm000682</link>
-      <guid isPermaLink="false">wpr-marathon-2025cm000682-2026-04-16-fe141eff6883</guid>
-      <pubDate>Thu, 16 Apr 2026 17:00:00 +0000</pubDate>
-      <description>Deferred entry of judgment approved.</description>
     </item>
   </channel>
 </rss>

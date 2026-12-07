@@ -4,7 +4,14 @@
     <title>WPR Court Tracker - case activity</title>
     <link>https://rowanflynnpilot.github.io/wpr-court-tracker/</link>
     <description>New activity on Marathon County court cases tracked by the Wausau Pilot &amp; Review newsroom.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 16:05:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:05:25 +0000</lastBuildDate>
+    <item>
+      <title>Court record updated: Wausau man pleads not guilty to bail jumping, disorderly conduct charges</title>
+      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#wausau-2026cm000231</link>
+      <guid isPermaLink="false">37-2026CM000231-Some(2026-12-07T19:40:42.511Z)</guid>
+      <pubDate>Mon, 07 Dec 2026 19:40:42 +0000</pubDate>
+      <description>State of Wisconsin vs. Robert Edward Dewayne Stevens Jr - the official court record changed. Open the case file for the reporting.</description>
+    </item>
     <item>
       <title>Court record updated: Weston man charged with attempted homicide in Wausau bar shooting</title>
       <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2026cf000604</link>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">wpr-marathon-2026cf000431-2026-06-05-f68014ea26fd</guid>
       <pubDate>Fri, 05 Jun 2026 17:00:00 +0000</pubDate>
       <description>At his initial appearance, Judge Suzanne O’Neill set bond at $500,000 cash.</description>
-    </item>
-    <item>
-      <title>Birnamwood man charged with homicide in brother’s stabbing death</title>
-      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2026cf000431</link>
-      <guid isPermaLink="false">wpr-marathon-2026cf000431-2026-06-04-1b79b060c3bf</guid>
-      <pubDate>Thu, 04 Jun 2026 17:00:00 +0000</pubDate>
-      <description>Charged with first-degree intentional homicide with a domestic abuse modifier.</description>
     </item>
   </channel>
 </rss>

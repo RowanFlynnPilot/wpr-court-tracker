@@ -4,7 +4,21 @@
     <title>WPR Court Tracker - case activity</title>
     <link>https://rowanflynnpilot.github.io/wpr-court-tracker/</link>
     <description>New activity on Marathon County court cases tracked by the Wausau Pilot &amp; Review newsroom.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 20:05:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:05:28 +0000</lastBuildDate>
+    <item>
+      <title>Court record updated: Weston man charged with attempted homicide in Wausau bar shooting</title>
+      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2026cf000604</link>
+      <guid isPermaLink="false">37-2026CF000604-Some(2026-12-07T20:45:44.432Z)</guid>
+      <pubDate>Mon, 07 Dec 2026 20:45:44 +0000</pubDate>
+      <description>State of Wisconsin vs. Jacob Allen Fong Lo - the official court record changed. Open the case file for the reporting.</description>
+    </item>
+    <item>
+      <title>Court record updated: Wausau man pleads not guilty to bail jumping, disorderly conduct charges</title>
+      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#wausau-2026cm000231</link>
+      <guid isPermaLink="false">37-2026CM000231-Some(2026-12-07T20:19:43.700Z)</guid>
+      <pubDate>Mon, 07 Dec 2026 20:19:43 +0000</pubDate>
+      <description>State of Wisconsin vs. Robert Edward Dewayne Stevens Jr - the official court record changed. Open the case file for the reporting.</description>
+    </item>
     <item>
       <title>Court record updated: Wausau man pleads not guilty to bail jumping, disorderly conduct charges</title>
       <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#wausau-2026cm000231</link>
@@ -340,20 +354,6 @@
       <guid isPermaLink="false">37-2026CM000231-Some(2026-06-25T20:11:00.033Z)</guid>
       <pubDate>Thu, 25 Jun 2026 20:11:00 +0000</pubDate>
       <description>State of Wisconsin vs. Robert Edward Dewayne Stevens Jr - the official court record changed. Open the case file for the reporting.</description>
-    </item>
-    <item>
-      <title>Wausau man pleads not guilty to bail jumping, disorderly conduct charges</title>
-      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#wausau-2026cm000231</link>
-      <guid isPermaLink="false">wpr-wausau-2026cm000231-2026-06-25-fb8814643218</guid>
-      <pubDate>Thu, 25 Jun 2026 17:00:00 +0000</pubDate>
-      <description>Pretrial conference held; judicial pretrial scheduled for Sept. 30.</description>
-    </item>
-    <item>
-      <title>Birnamwood man charged with homicide in brother’s stabbing death</title>
-      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2026cf000431</link>
-      <guid isPermaLink="false">wpr-marathon-2026cf000431-2026-06-05-f68014ea26fd</guid>
-      <pubDate>Fri, 05 Jun 2026 17:00:00 +0000</pubDate>
-      <description>At his initial appearance, Judge Suzanne O’Neill set bond at $500,000 cash.</description>
     </item>
   </channel>
 </rss>

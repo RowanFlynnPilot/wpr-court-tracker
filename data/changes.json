@@ -1,21 +1,13 @@
 {
-  "generatedAt": "2026-12-07T22:05:28.796228+00:00",
+  "generatedAt": "2026-12-08T16:05:25.693784+00:00",
   "changed": [
     {
-      "id": "wausau-2026cm000231",
-      "headline": "Wausau man pleads not guilty to bail jumping, disorderly conduct charges",
-      "caseNo": "2026CM000231",
+      "id": "marathon-2026cf000431",
+      "headline": "Birnamwood man charged with homicide in brother\u2019s stabbing death",
+      "caseNo": "2026CF000431",
       "county": "Marathon",
-      "updated": "2026-12-07T20:19:43+00:00",
-      "wccaUrl": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CM000231&countyNo=37"
-    },
-    {
-      "id": "marathon-2026cf000604",
-      "headline": "Weston man charged with attempted homicide in Wausau bar shooting",
-      "caseNo": "2026CF000604",
-      "county": "Marathon",
-      "updated": "2026-12-07T20:45:44+00:00",
-      "wccaUrl": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CF000604&countyNo=37&mode=details"
+      "updated": "2026-12-08T14:37:05+00:00",
+      "wccaUrl": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CF000431&countyNo=37&index=0&mode=details"
     }
   ]
 }

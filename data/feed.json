@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:35:19.890655+00:00",
+  "generatedAt": "2026-12-10T22:05:20.933236+00:00",
   "source": "Wisconsin Circuit Court Access (official per-case RSS feeds)",
   "requestEmail": "news@wausaupilotandreview.com",
   "disclaimer": "Information here is drawn from Wisconsin Circuit Court Access (WCCA) and Wausau Pilot & Review reporting. It is not the official court record and may lag the court file. The official custodian of circuit court records is the Clerk of Circuit Court in the county where the case was filed.",
@@ -555,6 +555,12 @@
       "status": "watching",
       "stageLabel": "Pretrial",
       "observed": [
+        {
+          "guid": "37-2026CF000604-Some(2026-12-10T21:40:29.702Z)",
+          "updated": "2026-12-10T21:40:29+00:00",
+          "officialCaption": "State of Wisconsin vs. Jacob Allen Fong Lo",
+          "observedAt": "2026-12-10T22:05:20.933236+00:00"
+        },
         {
           "guid": "37-2026CF000604-Some(2026-12-07T20:45:44.432Z)",
           "updated": "2026-12-07T20:45:44+00:00",

@@ -4,7 +4,21 @@
     <title>WPR Court Tracker - case activity</title>
     <link>https://rowanflynnpilot.github.io/wpr-court-tracker/</link>
     <description>New activity on Marathon County court cases tracked by the Wausau Pilot &amp; Review newsroom.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 22:05:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:05:19 +0000</lastBuildDate>
+    <item>
+      <title>Court record updated: Wausau man charged with killing roommate faces January trial</title>
+      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2025cf000943</link>
+      <guid isPermaLink="false">37-2025CF000943-Some(2026-12-15T21:50:59.654Z)</guid>
+      <pubDate>Tue, 15 Dec 2026 21:50:59 +0000</pubDate>
+      <description>State of Wisconsin vs. Dustin Stinson - the official court record changed. Open the case file for the reporting.</description>
+    </item>
+    <item>
+      <title>Court record updated: Wausau man pleads not guilty to bail jumping, disorderly conduct charges</title>
+      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#wausau-2026cm000231</link>
+      <guid isPermaLink="false">37-2026CM000231-Some(2026-12-15T20:13:56.374Z)</guid>
+      <pubDate>Tue, 15 Dec 2026 20:13:56 +0000</pubDate>
+      <description>State of Wisconsin vs. Robert Edward Dewayne Stevens Jr - the official court record changed. Open the case file for the reporting.</description>
+    </item>
     <item>
       <title>Court record updated: Weston man charged with attempted homicide in Wausau bar shooting</title>
       <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2026cf000604</link>
@@ -340,20 +354,6 @@
       <guid isPermaLink="false">wpr-marathon-2025cf001134-2026-08-12-61b93a80c1f4</guid>
       <pubDate>Wed, 12 Aug 2026 17:00:00 +0000</pubDate>
       <description>Pretrial conference held.</description>
-    </item>
-    <item>
-      <title>Weston man charged with attempted homicide in Wausau bar shooting</title>
-      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2026cf000604</link>
-      <guid isPermaLink="false">wpr-marathon-2026cf000604-2026-08-07-4bfb37a9464b</guid>
-      <pubDate>Fri, 07 Aug 2026 17:00:00 +0000</pubDate>
-      <description>Prosecutors amended the complaint to attempted first-degree intentional homicide.</description>
-    </item>
-    <item>
-      <title>Weston man charged with attempted homicide in Wausau bar shooting</title>
-      <link>https://rowanflynnpilot.github.io/wpr-court-tracker/#marathon-2026cf000604</link>
-      <guid isPermaLink="false">wpr-marathon-2026cf000604-2026-08-05-98a7aa84d542</guid>
-      <pubDate>Wed, 05 Aug 2026 17:00:00 +0000</pubDate>
-      <description>Charged with first-degree recklessly endangering safety in the Aug. 2 shooting outside M&amp;R Station.</description>
     </item>
   </channel>
 </rss>

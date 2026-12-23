@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:05:35.562917+00:00",
+  "generatedAt": "2026-12-23T16:05:31.787936+00:00",
   "source": "Wisconsin Circuit Court Access (official per-case RSS feeds)",
   "requestEmail": "news@wausaupilotandreview.com",
   "disclaimer": "Information here is drawn from Wisconsin Circuit Court Access (WCCA) and Wausau Pilot & Review reporting. It is not the official court record and may lag the court file. The official custodian of circuit court records is the Clerk of Circuit Court in the county where the case was filed.",
@@ -310,6 +310,12 @@
       "status": "watching",
       "stageLabel": "Pretrial",
       "observed": [
+        {
+          "guid": "37-2025CF001134-Some(2026-12-23T14:36:01.093Z)",
+          "updated": "2026-12-23T14:36:01+00:00",
+          "officialCaption": "State of Wisconsin vs. Enhnort Leonardo Araujo Valero",
+          "observedAt": "2026-12-23T16:05:31.787936+00:00"
+        },
         {
           "guid": "37-2025CF001134-Some(2026-12-22T17:53:34.509Z)",
           "updated": "2026-12-22T17:53:34+00:00",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:05:31.787936+00:00",
+  "generatedAt": "2026-12-23T18:05:47.443342+00:00",
   "source": "Wisconsin Circuit Court Access (official per-case RSS feeds)",
   "requestEmail": "news@wausaupilotandreview.com",
   "disclaimer": "Information here is drawn from Wisconsin Circuit Court Access (WCCA) and Wausau Pilot & Review reporting. It is not the official court record and may lag the court file. The official custodian of circuit court records is the Clerk of Circuit Court in the county where the case was filed.",
@@ -499,6 +499,12 @@
       "status": "watching",
       "stageLabel": "Pretrial",
       "observed": [
+        {
+          "guid": "37-2026CF000431-Some(2026-12-23T16:56:05.446Z)",
+          "updated": "2026-12-23T16:56:05+00:00",
+          "officialCaption": "State of Wisconsin vs. Timothy J. Anker",
+          "observedAt": "2026-12-23T18:05:47.443342+00:00"
+        },
         {
           "guid": "37-2026CF000431-Some(2026-12-22T16:15:30.685Z)",
           "updated": "2026-12-22T16:15:30+00:00",

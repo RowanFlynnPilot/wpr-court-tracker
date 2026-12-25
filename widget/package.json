@@ -10,7 +10,7 @@
     "render:cards": "node scripts/render-cards.mjs"
   },
   "dependencies": {
-    "pdfjs-dist": "^4.10.38",
+    "pdfjs-dist": "^6.5.438",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
